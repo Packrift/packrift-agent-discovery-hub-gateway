@@ -1,0 +1,67 @@
+{
+  "boundaries": [
+    "Static Packrift-owned gateway for the already-live public Agent Discovery Hub.",
+    "This gateway exposes source route health, route-type rollups, protocol-key rollups, schema summaries, and count-boundary notes only.",
+    "Source Agent Manifest, Not Human Search, and earlier technical/profile surfaces for the source hub are already counted and are not re-promoted here.",
+    "This is not search ranking, third-party endorsement, referring-domain proof, shipping proof, pricing proof, inventory proof, live purchase commitment, or private source disclosure.",
+    "No account, API key, credential, customer data, non-public commerce data, non-public economics, or private source path is included."
+  ],
+  "count_treatment": {
+    "indexing_receipts": "IndexNow receipts are discovery-only if accepted.",
+    "owned_public_url_mentions": "Only this gateway site's sitemap URLs are new owned public URL/mention movement.",
+    "referenced_existing_urls": "Existing Agent Discovery Hub routes, source Agent Manifest listing, source Not Human Search profile, and old technical/profile readbacks are referenced only and are not re-counted here.",
+    "third_party_referring_domains": "No third-party referring-domain movement is claimed by this owned gateway."
+  },
+  "gateway_generated_at": "2026-06-03T11:59:58Z",
+  "gateway_sitemap_url_count": 20,
+  "host": "packrift-agent-discovery-hub-gateway.vercel.app",
+  "sample_route_health_rows": 11,
+  "sample_schema_summary_rows": 7,
+  "sample_total_rows": 19,
+  "site": "https://packrift-agent-discovery-hub-gateway.vercel.app",
+  "source_asset": "https://packrift-agent-discovery-hub.vercel.app/",
+  "source_asset_name": "Packrift Agent Discovery Hub",
+  "source_protocol_summary": {
+    "json_action_total": 3,
+    "json_endpoint_total": 16,
+    "json_skill_total": 3,
+    "protocol_keys_observed": [
+      "a2a",
+      "capindex",
+      "mcp",
+      "openapi"
+    ]
+  },
+  "source_route_health": {
+    "auth_challenge_marker_count": 0,
+    "checked_route_count": 11,
+    "json_route_count": 7,
+    "noindex_route_count": 0,
+    "route_status_counts": {
+      "200": 11
+    }
+  },
+  "source_sitemap": {
+    "byte_count": 1557,
+    "content_type": "application/xml",
+    "final_url": "https://packrift-agent-discovery-hub.vercel.app/sitemap.xml",
+    "source_route_type_counts": {
+      "a2a_agent_card": 1,
+      "a2a_endpoint": 1,
+      "agent_manifest": 2,
+      "agent_web_manifest": 2,
+      "capability_card": 1,
+      "indexnow_key": 1,
+      "llms_txt": 1,
+      "robots": 1,
+      "source_homepage": 1
+    },
+    "source_status_counts": {
+      "200": 11
+    },
+    "source_url_count_current_public": 11,
+    "status": 200,
+    "url": "https://packrift-agent-discovery-hub.vercel.app/sitemap.xml"
+  },
+  "title": "Packrift Agent Discovery Hub Gateway"
+}

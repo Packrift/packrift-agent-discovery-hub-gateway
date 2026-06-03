@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://packrift-agent-discovery-hub-gateway.vercel.app/sitemap.xml

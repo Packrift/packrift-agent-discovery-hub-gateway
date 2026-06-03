@@ -1,0 +1,44 @@
+# Packrift Agent Discovery Hub Gateway
+
+Compact public gateway for the Packrift Agent Discovery Hub.
+
+- Gateway: https://packrift-agent-discovery-hub-gateway.vercel.app/
+- Source Agent Discovery Hub: https://packrift-agent-discovery-hub.vercel.app/
+- Source sitemap: https://packrift-agent-discovery-hub.vercel.app/sitemap.xml
+- Source sitemap URLs represented: 11
+- Source JSON routes summarized: 7
+- Gateway sitemap URLs: 20
+- Stats: https://packrift-agent-discovery-hub-gateway.vercel.app/data/stats.json
+- Sample JSONL: https://packrift-agent-discovery-hub-gateway.vercel.app/data/sample-agent-discovery-hub.jsonl
+- Agent Manifest: https://packrift-agent-discovery-hub-gateway.vercel.app/agent-manifest.json
+- OpenAPI: https://packrift-agent-discovery-hub-gateway.vercel.app/openapi.json
+- Methodology: https://packrift-agent-discovery-hub-gateway.vercel.app/methodology/
+
+## Boundary
+Read-only public reference. The source hub and its earlier directory/profile surfaces are not re-counted by this gateway. This is not search ranking, third-party endorsement, referring-domain proof, shipping proof, pricing proof, inventory proof, live purchase commitment, or private source disclosure.
+
+## Route Type Counts
+- a2a_agent_card: 1
+- a2a_endpoint: 1
+- agent_manifest: 2
+- agent_web_manifest: 2
+- capability_card: 1
+- indexnow_key: 1
+- llms_txt: 1
+- robots: 1
+- source_homepage: 1
+
+## Source Route Health Rows
+- /: source_homepage / status 200 / text/html; charset=utf-8
+- /.well-known/agent-card.json: a2a_agent_card / status 200 / application/json; charset=utf-8
+- /.well-known/agent-manifest.json: agent_manifest / status 200 / application/json; charset=utf-8
+- /.well-known/agent.json: agent_web_manifest / status 200 / application/json; charset=utf-8
+- /.well-known/capability-card.json: capability_card / status 200 / application/json; charset=utf-8
+- /agent-manifest.json: agent_manifest / status 200 / application/json; charset=utf-8
+- /agent.json: agent_web_manifest / status 200 / application/json; charset=utf-8
+- /api/a2a: a2a_endpoint / status 200 / application/json; charset=utf-8
+- /indexnow-key.txt: indexnow_key / status 200 / text/plain; charset=utf-8
+- /llms.txt: llms_txt / status 200 / text/plain; charset=utf-8
+- /robots.txt: robots / status 200 / text/plain; charset=utf-8
+
+Generated: 2026-06-03T11:59:58Z

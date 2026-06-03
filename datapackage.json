@@ -1,0 +1,18 @@
+{
+  "homepage": "https://packrift-agent-discovery-hub-gateway.vercel.app/",
+  "name": "packrift-agent-discovery-hub-gateway",
+  "profile": "data-package",
+  "resources": [
+    {
+      "format": "json",
+      "name": "stats",
+      "path": "data/stats.json"
+    },
+    {
+      "format": "jsonl",
+      "name": "sample-agent-discovery-hub",
+      "path": "data/sample-agent-discovery-hub.jsonl"
+    }
+  ],
+  "title": "Packrift Agent Discovery Hub Gateway"
+}

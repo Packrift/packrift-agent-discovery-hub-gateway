@@ -1,0 +1,64 @@
+{
+  "agent_notes": "Read-only public gateway. Pricing is free for these public files. Authentication is none. No account required and no API key or credentials are needed to read the public files. Source rows describe Packrift public Agent Discovery Hub resources. Referenced existing source URLs and old source-hub third-party surfaces are not re-counted by this gateway. This is not a search ranking claim, third-party endorsement, referring-domain proof, shipping proof, pricing proof, inventory proof, non-public commerce data disclosure, non-public economics disclosure, private source path, or live purchase commitment.",
+  "authentication": {
+    "required": false,
+    "type": "none"
+  },
+  "categories": [
+    "commerce",
+    "logistics",
+    "engineering",
+    "computing"
+  ],
+  "contact": {
+    "email": "farhan@packrift.com",
+    "github": "https://github.com/Packrift",
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "description": "A compact no-auth Packrift gateway for public Agent Discovery Hub route health, protocol rollups, schema summaries, and count boundaries.",
+  "documentation": "https://packrift-agent-discovery-hub-gateway.vercel.app/llms.txt",
+  "endpoints": [
+    {
+      "description": "Fetch Agent Discovery Hub Gateway route-health and protocol rollup stats.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/stats.json",
+      "response_description": "Public JSON stats for source route types, statuses, JSON route counts, protocol keys, and count boundaries."
+    },
+    {
+      "description": "Fetch bounded public source route health and schema-summary rows.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/sample-agent-discovery-hub.jsonl",
+      "response_description": "JSONL rows summarizing public source route status, route kind, JSON key counts, and count-boundary notes."
+    },
+    {
+      "description": "Enumerate Agent Discovery Hub Gateway URLs.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/sitemap.xml",
+      "response_description": "XML sitemap containing gateway home, rollup pages, manifests, data files, and support files."
+    }
+  ],
+  "homepage": "https://packrift-agent-discovery-hub-gateway.vercel.app/",
+  "last_updated": "2026-06-03T11:59:58Z",
+  "maintained_by": "organization",
+  "name": "Packrift Agent Discovery Hub Gateway",
+  "pricing": {
+    "free_tier": {
+      "queries_per_day": null,
+      "queries_per_month": null
+    },
+    "model": "free",
+    "paid_tier": null,
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "primary_category": "reference",
+  "provider": {
+    "name": "Packrift LLC",
+    "url": "https://packrift.com/"
+  },
+  "schema_version": "agentmanifest-0.3",
+  "spec_version": "agentmanifest-0.3",
+  "version": "1.0.0"
+}

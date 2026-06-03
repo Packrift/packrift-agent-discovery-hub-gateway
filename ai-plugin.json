@@ -1,0 +1,17 @@
+{
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-agent-discovery-hub-gateway.vercel.app/openapi.json"
+  },
+  "auth": {
+    "type": "none"
+  },
+  "contact_email": "farhan@packrift.com",
+  "description_for_human": "Packrift Agent Discovery Hub route-health and protocol-rollup gateway.",
+  "description_for_model": "Read public Packrift Agent Discovery Hub route health, protocol rollups, schema summaries, and count boundaries.",
+  "legal_info_url": "https://packrift.com/pages/contact",
+  "logo_url": "https://packrift-agent-discovery-hub-gateway.vercel.app/favicon.ico",
+  "name_for_human": "Packrift Agent Discovery Hub Gateway",
+  "name_for_model": "packrift_agent_discovery_hub_gateway",
+  "schema_version": "v1"
+}

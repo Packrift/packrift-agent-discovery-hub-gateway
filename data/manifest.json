@@ -1,0 +1,11 @@
+{
+  "gateway_sitemap_url_count": 20,
+  "generated_at": "2026-06-03T11:59:58Z",
+  "host": "packrift-agent-discovery-hub-gateway.vercel.app",
+  "sample_file": "https://packrift-agent-discovery-hub-gateway.vercel.app/data/sample-agent-discovery-hub.jsonl",
+  "site": "https://packrift-agent-discovery-hub-gateway.vercel.app",
+  "source_asset": "https://packrift-agent-discovery-hub.vercel.app/",
+  "source_sitemap": "https://packrift-agent-discovery-hub.vercel.app/sitemap.xml",
+  "stats_file": "https://packrift-agent-discovery-hub-gateway.vercel.app/data/stats.json",
+  "title": "Packrift Agent Discovery Hub Gateway"
+}

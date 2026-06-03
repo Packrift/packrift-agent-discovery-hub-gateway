@@ -1,0 +1,14 @@
+.DS_Store
+.vercel/
+node_modules/
+*.log
+local-qa*.json
+public-route-verification*.json
+post-publish*.json
+STATUS-*.md
+build-summary.json
+build_*.py
+post_publish_*.py
+verify_*.py
+swh-*.json
+swh-raw-README.md

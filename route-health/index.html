@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Packrift Agent Discovery Hub Gateway Route Health</title>
+  <meta name="description" content="Compact Packrift Agent Discovery Hub gateway for public route health, protocol rollups, schema summaries, and count boundaries.">
+  <link rel="canonical" href="https://packrift-agent-discovery-hub-gateway.vercel.app/route-health/">
+  <link rel="alternate" type="text/plain" href="https://packrift-agent-discovery-hub-gateway.vercel.app/llms.txt">
+  <link rel="alternate" type="application/json" href="https://packrift-agent-discovery-hub-gateway.vercel.app/agent-manifest.json">
+  <link rel="alternate" type="application/json" href="https://packrift-agent-discovery-hub-gateway.vercel.app/openapi.json">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "creator": {"@type": "Organization", "name": "Packrift LLC", "url": "https://packrift.com/"}, "dateModified": "2026-06-03T11:59:58Z", "description": "Compact Packrift gateway summarizing the public Agent Discovery Hub source sitemap, protocol routes, schema summaries, and count boundaries.", "distribution": [{"@type": "DataDownload", "contentUrl": "https://packrift-agent-discovery-hub-gateway.vercel.app/data/stats.json", "encodingFormat": "application/json"}, {"@type": "DataDownload", "contentUrl": "https://packrift-agent-discovery-hub-gateway.vercel.app/data/sample-agent-discovery-hub.jsonl", "encodingFormat": "application/x-ndjson"}], "isBasedOn": ["https://packrift-agent-discovery-hub.vercel.app/", "https://packrift-agent-discovery-hub.vercel.app/sitemap.xml"], "name": "Packrift Agent Discovery Hub Gateway", "publisher": {"@type": "Organization", "name": "Packrift LLC", "url": "https://packrift.com/"}, "url": "https://packrift-agent-discovery-hub-gateway.vercel.app/", "variableMeasured": ["source route type", "source route status", "source JSON route count", "protocol key", "schema summary"]}</script>
+  <style>
+    :root { color-scheme: light; --ink:#17202a; --muted:#53616d; --line:#d7dee6; --panel:#f7fafc; --accent:#0d6b57; --soft:#eefaf6; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--ink); background:white; line-height:1.55; }
+    header { border-bottom:1px solid var(--line); background:var(--panel); }
+    main, .wrap { width:min(1080px, calc(100vw - 32px)); margin:0 auto; }
+    header .wrap { padding:22px 0; }
+    main { padding:28px 0 44px; }
+    h1 { margin:0 0 10px; font-size:clamp(2rem, 4vw, 3.4rem); line-height:1.03; letter-spacing:0; }
+    h2 { margin:28px 0 10px; font-size:1.2rem; letter-spacing:0; }
+    p { max-width:900px; }
+    a { color:#0f5f59; }
+    nav { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    nav a { border:1px solid var(--line); border-radius:8px; padding:7px 10px; background:white; color:var(--ink); text-decoration:none; font-size:.92rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin:18px 0; }
+    .metric { border:1px solid var(--line); border-radius:8px; padding:14px; background:var(--soft); }
+    .metric strong { display:block; font-size:1.65rem; line-height:1.1; }
+    table { width:100%; border-collapse:collapse; margin:14px 0 24px; background:white; }
+    th, td { border:1px solid var(--line); padding:10px; text-align:left; vertical-align:top; overflow-wrap:anywhere; }
+    th { background:var(--panel); }
+    code { background:var(--panel); padding:2px 5px; border-radius:5px; }
+    .note { border-left:4px solid var(--accent); padding:10px 12px; background:var(--panel); }
+    footer { border-top:1px solid var(--line); color:var(--muted); padding:18px 0 32px; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Packrift Agent Discovery Hub Gateway</h1>
+    <p>Compact public gateway for the Packrift Agent Discovery Hub. Generated 2026-06-03T11:59:58Z.</p>
+    <nav>
+      <a href="/">Overview</a>
+      <a href="/methodology/">Methodology</a>
+      <a href="/route-health/">Route Health</a>
+      <a href="/protocol-rollups/">Protocol Rollups</a>
+      <a href="/sidecar-schema/">Sidecar Schema</a>
+      <a href="/public-boundaries/">Public Boundaries</a>
+      <a href="/data/stats.json">Stats JSON</a>
+      <a href="/llms.txt">llms.txt</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="wrap">
+  <h2>Source Route Health</h2>
+  <table><tr><th>Path</th><th>Kind</th><th>Status</th><th>Bytes</th><th>Source</th></tr><tr><th>/</th><td>source_homepage</td><td>200</td><td>14,530</td><td><a href="https://packrift-agent-discovery-hub.vercel.app/">source</a></td></tr><tr><th>/.well-known/agent-card.json</th><td>a2a_agent_card</td><td>200</td><td>5,538</td><td><a href="https://packrift-agent-discovery-hub.vercel.app/.well-known/agent-card.json">source</a></td></tr><tr><th>/.well-known/agent-manifest.json</th><td>agent_manifest</td><td>200</td><td>5,795</td><td><a href="https://packrift-agent-discovery-hub.vercel.app/.well-known/agent-manifest.json">source</a></td></tr><tr><th>/.well-known/agent.json</th><td>agent_web_manifest</td><td>200</td><td>5,671</td><td><a href="https://packrift-agent-discovery-hub.vercel.app/.well-known/agent.json">source</a></td></tr><tr><th>/.well-known/capability-card.json</th><td>capability_card</td><td>200</td><td>2,971</td><td><a href="https://packrift-agent-discovery-hub.vercel.app/.well-known/capability-card.json">source</a></td></tr><tr><th>/agent-manifest.json</th><td>agent_manifest</td><td>200</td><td>5,795</td><td><a href="https://packrift-agent-discovery-hub.vercel.app/agent-manifest.json">source</a></td></tr><tr><th>/agent.json</th><td>agent_web_manifest</td><td>200</td><td>559</td><td><a href="https://packrift-agent-discovery-hub.vercel.app/agent.json">source</a></td></tr><tr><th>/api/a2a</th><td>a2a_endpoint</td><td>200</td><td>360</td><td><a href="https://packrift-agent-discovery-hub.vercel.app/api/a2a">source</a></td></tr><tr><th>/indexnow-key.txt</th><td>indexnow_key</td><td>200</td><td>33</td><td><a href="https://packrift-agent-discovery-hub.vercel.app/indexnow-key.txt">source</a></td></tr><tr><th>/llms.txt</th><td>llms_txt</td><td>200</td><td>2,478</td><td><a href="https://packrift-agent-discovery-hub.vercel.app/llms.txt">source</a></td></tr><tr><th>/robots.txt</th><td>robots</td><td>200</td><td>549</td><td><a href="https://packrift-agent-discovery-hub.vercel.app/robots.txt">source</a></td></tr></table>
+  <h2>Route Status Rollup</h2>
+  <table><tr><th>Status</th><th>Count</th></tr><tr><th>200</th><td>11</td></tr></table>
+</section>
+</main>
+<footer><div class="wrap">Packrift LLC public Agent Discovery Hub gateway. Source: <a href="https://packrift-agent-discovery-hub.vercel.app/">https://packrift-agent-discovery-hub.vercel.app/</a>.</div></footer>
+</body>
+</html>

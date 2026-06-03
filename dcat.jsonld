@@ -1,0 +1,21 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "dcat:Dataset",
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": "https://packrift-agent-discovery-hub-gateway.vercel.app/data/stats.json",
+      "dct:format": "application/json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": "https://packrift-agent-discovery-hub-gateway.vercel.app/data/sample-agent-discovery-hub.jsonl",
+      "dct:format": "application/x-ndjson"
+    }
+  ],
+  "dct:publisher": {
+    "@type": "foaf:Agent",
+    "foaf:name": "Packrift LLC"
+  },
+  "dct:title": "Packrift Agent Discovery Hub Gateway"
+}
